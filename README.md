@@ -38,6 +38,7 @@ Git, Docker, Wrangler, Playwright, Vitest, ESLint, Prettier
 ## Selected projects
 
 Coursework repositories are private. These are the projects I have built and the stack behind each one.
+The Piggyway entry links to a public write-up, because that codebase belongs to the company.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -45,7 +46,7 @@ Coursework repositories are private. These are the projects I have built and the
 | ReactWeb | Web application with a separate client and server | React, Vite, Node.js |
 | ReactNative | Mobile application built for a university course | React Native, Expo, TypeScript |
 | FunctionalJS | Command line deck converter written in plain JavaScript | JavaScript, Node.js |
-| Piggyway | Production e-commerce and boarding platform | Next.js, Bun, Hono, Postgres, Drizzle, Directus, Cloudflare Workers |
+| [Piggyway case study](https://github.com/Kayson0325/piggyway-case-study) | Production e-commerce and boarding platform, written up as a public case study. The source is private. | Next.js, Bun, Hono, Postgres, Drizzle, Directus, Cloudflare Workers |
 
 ## Contact
 
