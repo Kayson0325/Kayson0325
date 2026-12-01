@@ -52,3 +52,5 @@ The Piggyway entry links to a public write-up, because that codebase belongs to 
 
 - Email: [yu04jia03cheng25@outlook.com](mailto:yu04jia03cheng25@outlook.com)
 - GitHub: [@Kayson0325](https://github.com/Kayson0325)
+- LinkedIn: [jiacheng-kayson-yu](https://www.linkedin.com/in/jiacheng-kayson-yu)
+- Portfolio: [kayson-portfolio.workers-practice.workers.dev](https://kayson-portfolio.workers-practice.workers.dev)
